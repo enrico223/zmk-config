@@ -20,7 +20,6 @@
 ---
 
 include:
-<<<<<<< HEAD
   - board: nice_nano
     shield: splitkb_aurora_sweep_left
   - board: nice_nano
