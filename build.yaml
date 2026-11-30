@@ -18,8 +18,9 @@
 #     artifact-name: corne_left_with_studio
 #
 ---
+
 include:
-  - board: nice_nano
-    shield: splitkb_aurora_sweep_left
-  - board: nice_nano
-    shield: splitkb_aurora_sweep_right
+  - board: nrf52840dk_nrf52840
+    shield: corne_left
+  - board: nrf52840dk_nrf52840
+    shield: corne_right
